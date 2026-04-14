@@ -22,3 +22,6 @@ A Machine Learning-based system to detect network intrusions and cyber threats u
 - Confusion matrix & classification report included
 
 ## 📁 Project Structure
+
+## 📸 App Preview
+![Streamlit App](images/app.png)
